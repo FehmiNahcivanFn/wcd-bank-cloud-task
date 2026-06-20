@@ -1,0 +1,10 @@
+name: Ilk Eylem Testi
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Basari Mesaji
+        run: echo "GitHub Actions is akisi basariyla calisiyor!"
